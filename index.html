@@ -155,7 +155,7 @@ nav button[aria-selected="true"]{color:var(--ink);font-weight:650;background:var
 
 <script>
 // Opsional: tempel URL Web App Apps Script (.../exec) di dalam tanda kutip di bawah agar langsung tersinkron di semua HP tanpa input manual
-var DEFAULT_CLOUD_URL = "";
+var DEFAULT_CLOUD_URL = "https://script.google.com/macros/s/AKfycbyBk93Qr55URjsH5jKXNOdoPj15nAeOdBjv_xTaU-KGXxNjFHFWtTod76fhu5ovZDPA/exec";
 
 var K = "mb_v2", URL_KEY = "mb_cloud_url";
 var TYPES = {inc:"Pemasukan",exp:"Pengeluaran",bill:"Tagihan",sav:"Tabungan"};
@@ -449,7 +449,7 @@ document.addEventListener("click",function(e){
       }
       S.tx.splice(i,1);save();render();toast("Transaksi dihapus");
     }
-  }
+  }f
   var rm=e.target.getAttribute&&e.target.getAttribute("data-rm");
   if(rm!==null&&rm!==undefined){
     var a=S.acc[rm];
